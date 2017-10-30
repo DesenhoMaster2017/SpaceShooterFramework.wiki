@@ -1,3 +1,20 @@
+## Sobre
+
 Bem vindo a Space Shooter Framework wiki!
 
 O Space Shooter Framework é uma framework para desenvolvimento de jogos 2D do gênero shoot'em up. O framework tem como base a biblioteca [Jplay](http://www2.ic.uff.br/jplay/index.html) desenvolvida na Universidade Federal Fluminense.
+
+## Equipe do projeto
+
+O projeto está sendo desenvolvido por alunos da disciplina Desenho de Software, ministrada no curso de Engenharia de Software, da Universidade de Brasília, campus Gama.
+
+| Nome | GitHub |
+| :-----: | :-----: |
+| Halê Valente | [@halevalente](https://github.com/halevalente)|
+| Isaac Borges | [@isaacborges](https://github.com/isaacborges)|
+| Kleber Moreira | [@kleberbritomoreira10](https://github.com/kleberbritomoreira10)|
+| Leonardo Cambraia | [@cambraia](https://github.com/cambraia)|
+| Lucas Costa | [@lucasca73](https://github.com/lucasca73)|
+| Lucas Pereira | [@lugope](https://github.com/lugope)|
+| Miguel Neri | [@MiguelNery](https://github.com/MiguelNery)|
+| Vinicius Borges | [@ViBorges](https://github.com/ViBorges)|
