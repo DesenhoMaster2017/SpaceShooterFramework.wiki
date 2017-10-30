@@ -1,44 +1,46 @@
 # Frozen Spots
 A parte da framework que não foi projetada para adaptação definido a arquitetura geral de um sistema e seus componentes básicos.
 
-GameController
-* Responsável por controlar a transição das cenas do jogo.
+### GameController
+Responsável por controlar a transição das cenas do jogo.
 
-GameWorld
-* Responsável por analizar as colisões que ocorrem na cena e gerenciar as pools de Game Entities.
+### GameWorld
+Responsável por analizar as colisões que ocorrem na cena e gerenciar as pools de Game Entities.
 
-GameEvolver
-* Controla os eventos que ocorrem com a progreção do jogo.
+### GameEvolver
+Controla os eventos que ocorrem com a progreção do jogo.
 
 
 # Hot Spots
 
 Hot spots são partes do código que comunicam as funções internas da framework com aplicações externas. 
 
-Scenes (Herança e implementação)
+### Scenes (Herança e implementação)
 * Ranking, menus, etc
+
 A framework possui um gerenciamento de cenas para organizar o andamento do jogo. As cenas são gerenciadas pela GameController. A GameScene, classe abstrata, é passível de herança e implementação.
 
-Behavior
+### Behavior
 * Movimentação dos inimigos
 
-Events (Composição + Interface)
+### Events (Composição + Interface)
 * Eventos do jogo
+
 A framework possui um gerenciamento de eventos do jogo, podem ser adicionados novos eventos dinamicamente. Mas a implementação do gerenciamento de eventos é encapsulada. É aberto uma interface para callback do disparo dos evento.
 
-Banco de dados 
+### Banco de dados 
 * Persistência dos dados do jogo
+
 não implementado.
 
-Game Entity (Herança)
+### Game Entity (Herança)
 * Entidade básica do jogo
 
-
-Player (Herança)
+### Player (Herança)
 * Entidade que lida com inputs
 
-Observer-HUD 
+### Observer-HUD 
 * Mostra as informações do jogo pro jogador
 
-Pool (Herança e implementação)
+### Pool (Herança e implementação)
 * Gerência reciclagem dos objetos
