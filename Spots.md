@@ -12,26 +12,32 @@ GameEvolver
 
 # Hot Spots
 
-Scenes
+Hot spots são partes do código que comunicam as funções internas da framework com aplicações externas. 
+
+Scenes (Herança e implementação)
 * Ranking, menus, etc
+A framework possui um gerenciamento de cenas para organizar o andamento do jogo. As cenas são gerenciadas pela GameController. A GameScene, classe abstrata, é passível de herança e implementação.
 
 Behavior
 * Movimentação dos inimigos
 
-Events
+Events (Composição + Interface)
 * Eventos do jogo
+A framework possui um gerenciamento de eventos do jogo, podem ser adicionados novos eventos dinamicamente. Mas a implementação do gerenciamento de eventos é encapsulada. É aberto uma interface para callback do disparo dos evento.
 
-Banco de dados
+Banco de dados 
 * Persistência dos dados do jogo
+não implementado.
 
-Game Entity
-* Entidade 
+Game Entity (Herança)
+* Entidade básica do jogo
 
-Player
+
+Player (Herança)
 * Entidade que lida com inputs
 
-Observer-HUD
+Observer-HUD 
 * Mostra as informações do jogo pro jogador
 
-Pool
+Pool (Herança e implementação)
 * Gerência reciclagem dos objetos
