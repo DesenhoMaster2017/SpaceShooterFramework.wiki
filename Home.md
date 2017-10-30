@@ -1,4 +1,4 @@
-![sup g](https://i.imgur.com/CzNm6zz.png)
+![Imgur](https://i.imgur.com/PP341Gs.png)
 ## Sobre
 
 Bem vindo a Double Wings Framework wiki!
