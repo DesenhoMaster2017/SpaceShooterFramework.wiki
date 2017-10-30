@@ -18,3 +18,7 @@ O projeto está sendo desenvolvido por alunos da disciplina Desenho de Software,
 | Lucas Pereira | [@lugope](https://github.com/lugope)|
 | Miguel Neri | [@MiguelNery](https://github.com/MiguelNery)|
 | Vinicius Borges | [@ViBorges](https://github.com/ViBorges)|
+
+## Objetivo
+        O objetivo deste trabalho é desenvolver uma framework que permita ao usuário construir um jogo SpaceShooter em Java, fácil e rapidamente.
+	A framework disponibilizará componentes úteis e essenciais como Controladora de Jogo e Controladora de Eventos, além de permitir a customização de elementos como Entidades do Jogo, Cenas, Comportamentos programados, Bancos de Dados, etc.
