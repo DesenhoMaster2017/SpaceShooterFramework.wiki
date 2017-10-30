@@ -31,8 +31,6 @@ A framework possui um gerenciamento de eventos do jogo, podem ser adicionados no
 ### Banco de dados 
 * Persistência dos dados do jogo
 
-não implementado.
-
 ### Game Entity (Herança)
 * Entidade básica do jogo
 
