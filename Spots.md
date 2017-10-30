@@ -43,5 +43,6 @@ A framework possui um gerenciamento de eventos do jogo, podem ser adicionados no
 * Gerência reciclagem dos objetos
 
 # Ilustração no diagrama
+O diagrama de classe abaixo ilustra os Hot-Spots em vermelho e os Frozen-Spots em azul.
 
 [[Diagrama de Classes.png]]
