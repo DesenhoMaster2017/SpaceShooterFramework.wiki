@@ -10,6 +10,8 @@ Responsável por analizar as colisões que ocorrem na cena e gerenciar as pools 
 ### GameEvolver
 Controla os eventos que ocorrem com a progreção do jogo.
 
+### Behavior
+Define o comportamento do inimigo a partir de um script.
 
 # Hot Spots
 
@@ -19,9 +21,6 @@ Hot spots são partes do código que comunicam as funções internas da framewor
 * Ranking, menus, etc
 
 A framework possui um gerenciamento de cenas para organizar o andamento do jogo. As cenas são gerenciadas pela GameController. A GameScene, classe abstrata, é passível de herança e implementação.
-
-### Behavior
-* Movimentação dos inimigos
 
 ### Events (Composição + Interface)
 * Eventos do jogo
