@@ -41,3 +41,7 @@ A framework possui um gerenciamento de eventos do jogo, podem ser adicionados no
 
 ### Pool (Herança e implementação)
 * Gerência reciclagem dos objetos
+
+# Ilustração no diagrama
+
+[[Diagrama de Classes.png]]
