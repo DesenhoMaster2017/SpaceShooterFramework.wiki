@@ -1,13 +1,14 @@
 # Frozen Spots
+A parte da framework que não foi projetada para adaptação definido a arquitetura geral de um sistema e seus componentes básicos.
 
 GameController
-* Gerencia as cenas do jogo
+* Responsável por controlar a transição das cenas do jogo.
 
 GameWorld
-* Gerencia eventos do jogo, colisão, reciclagem
+* Responsável por analizar as colisões que ocorrem na cena e gerenciar as pools de Game Entities.
 
 GameEvolver
-* Gerencia eventos
+* Controla os eventos que ocorrem com a progreção do jogo.
 
 
 # Hot Spots
