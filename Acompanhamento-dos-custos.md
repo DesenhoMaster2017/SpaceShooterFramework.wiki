@@ -16,7 +16,7 @@
 | Sprint 2                 | 2       | R$2.499,84           |
 | Sprint 3                 | 2       | R$2.499,84           |
 | Ajustes finais           | 1       | R$1.249,92           |
-| **Custo total estimado** | **7**   | **R$12.499,20**      |
+| **Custo total estimado** | **7**   | **R$8.749,44**       |
 
 ## Acompanhamento dos Custos
 
