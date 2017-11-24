@@ -13,6 +13,9 @@ Controla os eventos que ocorrem com a progreção do jogo.
 ### Behavior
 Define o comportamento do inimigo a partir de um script.
 
+### Observer
+Responsável por observar alguma classe e toma ação se ocorrer alguma atualização dessa classe em específico.
+
 # Hot Spots
 
 Hot spots são partes do código que comunicam as funções internas da framework com aplicações externas. 
@@ -36,7 +39,7 @@ A framework possui um gerenciamento de eventos do jogo, podem ser adicionados no
 ### Player (Herança)
 * Entidade que lida com inputs
 
-### Observer-HUD 
+### HUD 
 * Mostra as informações do jogo pro jogador
 
 ### Pool (Herança e implementação)
