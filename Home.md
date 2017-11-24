@@ -20,6 +20,13 @@ O projeto está sendo desenvolvido por alunos da disciplina Desenho de Software,
 | Miguel Neri | [@MiguelNery](https://github.com/MiguelNery)|
 | Vinicius Borges | [@ViBorges](https://github.com/ViBorges)|
 
+## Contexto
+DoubleWings Framework foi desenvolvido para aqueles amantes de jogos do estilo shoot ‘em up que desejam uma experiência mais personalizada e que tenha a cara dele.
+
+Ao possibilitar a edição de alguns aspectos do jogo, principalmente os aspectos visuais e comportamentais das entidades, DoubleWings Framework é uma ferramenta poderosa para auxiliar na criação de um jogo como você almeja, disponibilizando uma plataforma sólida sobre a qual o desenvolvedor irá trabalhar, se preocupando menos em como ela funciona e mais na grande variedade de ideias ele poderá aplicar a um jogo.
+
+Use sua imaginação e crie jogos incríveis com essa ferramenta. Desperte o Game Designer que há dentro de você!
+
 ## Objetivo
 O objetivo deste trabalho é desenvolver uma framework que permita ao usuário construir um jogo SpaceShooter em Java, fácil e rapidamente.
 
